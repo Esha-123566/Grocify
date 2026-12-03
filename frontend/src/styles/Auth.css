@@ -1,0 +1,219 @@
+
+/* =========================================
+   GROCIFY LOGIN & REGISTER PAGES
+========================================= */
+
+.auth-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #edf7ef, #f8fbf8);
+}
+
+/* AUTH CARD */
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    padding: 42px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 15px 45px rgba(34, 85, 48, 0.10);
+}
+
+/* LOGO */
+
+.auth-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+    color: #27834b;
+    font-size: 28px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.auth-logo svg {
+    color: #27834b;
+}
+
+/* HEADINGS */
+
+.auth-card h1 {
+    margin: 0;
+    color: #26352b;
+    text-align: center;
+    font-size: 29px;
+    font-weight: 800;
+}
+
+.auth-subtitle {
+    margin: 10px 0 28px;
+    color: #89948c;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FORM FIELDS */
+
+.auth-field {
+    margin-bottom: 20px;
+}
+
+.auth-field label {
+    display: block;
+    margin-bottom: 9px;
+    color: #35483a;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.auth-field input {
+    width: 100%;
+    height: 49px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    border: 1px solid #dfe8e1;
+    border-radius: 10px;
+    outline: none;
+    background: #fbfdfb;
+    color: #26352b;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.auth-field input::placeholder {
+    color: #aab4ac;
+}
+
+.auth-field input:focus {
+    border-color: #27834b;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(39, 131, 75, 0.09);
+}
+
+/* PASSWORD FIELD */
+
+.auth-password {
+    position: relative;
+    width: 100%;
+}
+
+.auth-password input {
+    padding-right: 48px;
+}
+
+.auth-password button {
+    position: absolute;
+    top: 50%;
+    right: 13px;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    border: none;
+    background: transparent;
+    color: #77847a;
+    cursor: pointer;
+}
+
+.auth-password button:hover {
+    color: #27834b;
+}
+
+/* SUBMIT BUTTON */
+
+.auth-submit {
+    width: 100%;
+    height: 50px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 10px;
+    background: #27834b;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 750;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.auth-submit:hover {
+    background: #1e693b;
+    box-shadow: 0 6px 15px rgba(39, 131, 75, 0.18);
+    transform: translateY(-2px);
+}
+
+.auth-submit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ERROR MESSAGE */
+
+.auth-error {
+    margin-bottom: 18px;
+    padding: 12px 14px;
+    border: 1px solid #ffd5d5;
+    border-radius: 9px;
+    background: #fff0f0;
+    color: #c03939;
+    font-size: 13px;
+}
+
+/* LOGIN / REGISTER LINK */
+
+.auth-switch {
+    margin-top: 25px;
+    color: #77847a;
+    text-align: center;
+    font-size: 14px;
+}
+
+.auth-switch a {
+    color: #27834b;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* BACK TO STORE */
+
+.auth-back {
+    display: block;
+    margin-top: 22px;
+    color: #7b887e;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.auth-back:hover {
+    color: #27834b;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 30px 22px;
+    }
+
+    .auth-card h1 {
+        font-size: 25px;
+    }
+}
